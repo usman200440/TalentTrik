@@ -1,0 +1,3245 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\Vision 2025 (GigHire).bundle.scp.css",
+      "PackagePath": "staticwebassets\\Vision 2025 (GigHire).bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Ai Assets\\chatbot.css",
+      "PackagePath": "staticwebassets\\Ai Assets\\chatbot.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_Assets\\gig.js",
+      "PackagePath": "staticwebassets\\Freelance_Assets\\gig.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_Assets\\script.js",
+      "PackagePath": "staticwebassets\\Freelance_Assets\\script.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_Assets\\styles.css",
+      "PackagePath": "staticwebassets\\Freelance_Assets\\styles.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\Gig_Template.rar",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\Gig_Template.rar"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\TalentTrik_20250829_051250274.mp4",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\TalentTrik_20250829_051250274.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\TalentTrik_20250829_051250274.rar",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\TalentTrik_20250829_051250274.rar"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\TalentTrik_20250829_074858667.mp4",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\TalentTrik_20250829_074858667.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\TalentTrik_20250829_074858667.rar",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\TalentTrik_20250829_074858667.rar"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\TalentTrik_20250829_142001515.mp4",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\TalentTrik_20250829_142001515.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\TalentTrik_20250829_142001515.rar",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\TalentTrik_20250829_142001515.rar"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\Talentrik.rar",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\Talentrik.rar"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\VX0FK6E9RF3DWOHK (online-video-cutter.com).mp4",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\VX0FK6E9RF3DWOHK (online-video-cutter.com).mp4"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\VX0FK6E9RF3DWOHK.mp4",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\VX0FK6E9RF3DWOHK.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\Freelance_uploads\\Websites.mp4",
+      "PackagePath": "staticwebassets\\Freelance_uploads\\Websites.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\01f54118-7b36-4b05-a9f5-56f304c11e29.png",
+      "PackagePath": "staticwebassets\\GigImages\\01f54118-7b36-4b05-a9f5-56f304c11e29.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\07a35010-3d57-470e-a535-43041331b34a.png",
+      "PackagePath": "staticwebassets\\GigImages\\07a35010-3d57-470e-a535-43041331b34a.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\0fdb7355-2890-4d0f-85bc-d68ffcd1db51.png",
+      "PackagePath": "staticwebassets\\GigImages\\0fdb7355-2890-4d0f-85bc-d68ffcd1db51.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\12be9882-ccde-4efe-8355-fbc691e78409.png",
+      "PackagePath": "staticwebassets\\GigImages\\12be9882-ccde-4efe-8355-fbc691e78409.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\180ba611-281c-43b7-9973-79ccc7ee585c.png",
+      "PackagePath": "staticwebassets\\GigImages\\180ba611-281c-43b7-9973-79ccc7ee585c.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\18d5d329-4a7e-4155-904c-4385381df496.png",
+      "PackagePath": "staticwebassets\\GigImages\\18d5d329-4a7e-4155-904c-4385381df496.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\4ad24392-e9a6-4eac-8e67-381860ec4505.png",
+      "PackagePath": "staticwebassets\\GigImages\\4ad24392-e9a6-4eac-8e67-381860ec4505.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\54b7f8ef-5cac-4415-9ef8-c6e7f2836619.png",
+      "PackagePath": "staticwebassets\\GigImages\\54b7f8ef-5cac-4415-9ef8-c6e7f2836619.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\567b8efb-73de-4a17-ba6e-487d355ad74f.png",
+      "PackagePath": "staticwebassets\\GigImages\\567b8efb-73de-4a17-ba6e-487d355ad74f.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\6186275e-a929-4f54-ae2b-3872ddc9cf7b.png",
+      "PackagePath": "staticwebassets\\GigImages\\6186275e-a929-4f54-ae2b-3872ddc9cf7b.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\656b4886-16b2-4b2b-82e3-a4ad0965fc08.png",
+      "PackagePath": "staticwebassets\\GigImages\\656b4886-16b2-4b2b-82e3-a4ad0965fc08.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\68f1b403-e0d3-4557-ac61-f5d1faef6b34.png",
+      "PackagePath": "staticwebassets\\GigImages\\68f1b403-e0d3-4557-ac61-f5d1faef6b34.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\71639c14-62a9-4f79-9f5c-fe195a245bb6.png",
+      "PackagePath": "staticwebassets\\GigImages\\71639c14-62a9-4f79-9f5c-fe195a245bb6.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\73e99f75-a02c-488c-8540-b2d610343061.png",
+      "PackagePath": "staticwebassets\\GigImages\\73e99f75-a02c-488c-8540-b2d610343061.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\882edc9b-2879-4415-a3e9-23b9fa9e21e7.png",
+      "PackagePath": "staticwebassets\\GigImages\\882edc9b-2879-4415-a3e9-23b9fa9e21e7.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\8d414bcf-4c8c-41eb-9ab2-aaa10b45ac3b.png",
+      "PackagePath": "staticwebassets\\GigImages\\8d414bcf-4c8c-41eb-9ab2-aaa10b45ac3b.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\a161ecd6-246e-49ff-b4af-f30d8f248ec0.png",
+      "PackagePath": "staticwebassets\\GigImages\\a161ecd6-246e-49ff-b4af-f30d8f248ec0.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\a2c4cfca-edc4-41b5-81ef-cc3c1322ea8d.png",
+      "PackagePath": "staticwebassets\\GigImages\\a2c4cfca-edc4-41b5-81ef-cc3c1322ea8d.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\a3d67d03-a1bd-45dd-a596-6b7b5b754857.png",
+      "PackagePath": "staticwebassets\\GigImages\\a3d67d03-a1bd-45dd-a596-6b7b5b754857.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\a4981a78-e707-42f4-bd01-029d548d8c7a.png",
+      "PackagePath": "staticwebassets\\GigImages\\a4981a78-e707-42f4-bd01-029d548d8c7a.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\a7a5f388-4cc9-474e-9043-00f3673aa0ae.png",
+      "PackagePath": "staticwebassets\\GigImages\\a7a5f388-4cc9-474e-9043-00f3673aa0ae.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\b3186906-04ea-458d-9468-f2aff3bb2775.png",
+      "PackagePath": "staticwebassets\\GigImages\\b3186906-04ea-458d-9468-f2aff3bb2775.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\d6e9ce21-d41b-45e5-888e-212fa57350b2.png",
+      "PackagePath": "staticwebassets\\GigImages\\d6e9ce21-d41b-45e5-888e-212fa57350b2.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\dc1b40d3-4ab9-4a86-b826-a02576c071b4.png",
+      "PackagePath": "staticwebassets\\GigImages\\dc1b40d3-4ab9-4a86-b826-a02576c071b4.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\ea3f6600-a48d-448f-96e8-a03af06daa13.png",
+      "PackagePath": "staticwebassets\\GigImages\\ea3f6600-a48d-448f-96e8-a03af06daa13.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\ea57a6af-78c3-4a07-89db-d3d63a20a99f.png",
+      "PackagePath": "staticwebassets\\GigImages\\ea57a6af-78c3-4a07-89db-d3d63a20a99f.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\ecb35a36-3bcb-47b9-a44d-d987e48f9856.png",
+      "PackagePath": "staticwebassets\\GigImages\\ecb35a36-3bcb-47b9-a44d-d987e48f9856.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\ff2a828f-9a00-41cf-809b-f01286ebda56.png",
+      "PackagePath": "staticwebassets\\GigImages\\ff2a828f-9a00-41cf-809b-f01286ebda56.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\GigImages\\fff8ccc3-c571-44ad-98e4-c898a6b395fe.png",
+      "PackagePath": "staticwebassets\\GigImages\\fff8ccc3-c571-44ad-98e4-c898a6b395fe.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\css\\nucleo-icons.css",
+      "PackagePath": "staticwebassets\\admin_assets\\css\\nucleo-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\css\\nucleo-svg.css",
+      "PackagePath": "staticwebassets\\admin_assets\\css\\nucleo-svg.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\css\\soft-ui-dashboard.css",
+      "PackagePath": "staticwebassets\\admin_assets\\css\\soft-ui-dashboard.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\css\\soft-ui-dashboard.css.map",
+      "PackagePath": "staticwebassets\\admin_assets\\css\\soft-ui-dashboard.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\css\\soft-ui-dashboard.min.css",
+      "PackagePath": "staticwebassets\\admin_assets\\css\\soft-ui-dashboard.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo-icons.eot",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo-icons.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo-icons.ttf",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo-icons.woff",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo-icons.woff2",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo-icons.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo.eot",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo.eot"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo.ttf",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo.woff",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo.woff"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\fonts\\nucleo.woff2",
+      "PackagePath": "staticwebassets\\admin_assets\\fonts\\nucleo.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\apple-icon.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\apple-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\bg1.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\bg1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\bruce-mars.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\bruce-mars.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved-10.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved-10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved-11.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved-11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved-6.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved-8.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved0.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved1.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved10.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved11-small.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved11-small.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved11.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved12.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved13.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved14.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved19.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved2.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved21.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved3.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved4.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved5-small.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved5-small.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved5.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved6-small.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved6-small.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved6.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved7.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved8.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\curved9.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\curved9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\curved-images\\white-curved.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\curved-images\\white-curved.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\down-arrow-dark.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\down-arrow-dark.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\down-arrow-white.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\down-arrow-white.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\down-arrow.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\down-arrow.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\home-decor-1.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\home-decor-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\home-decor-2.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\home-decor-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\home-decor-3.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\home-decor-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\illustrations\\rocket-dark.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\illustrations\\rocket-dark.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\illustrations\\rocket-white.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\illustrations\\rocket-white.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\ivana-square.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\ivana-square.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\ivancik.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\ivancik.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\kal-visuals-square.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\kal-visuals-square.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\logo-ct-dark.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\logo-ct-dark.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\logo-ct.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\logo-ct.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\logos\\mastercard.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\logos\\mastercard.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\logos\\visa.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\logos\\visa.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\marie.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\marie.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\shapes\\pattern-lines.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\shapes\\pattern-lines.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\shapes\\shape-1.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\shapes\\shape-1.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\shapes\\shape-2.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\shapes\\shape-2.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\shapes\\shape-3.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\shapes\\shape-3.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\shapes\\wave-down.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\shapes\\wave-down.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\shapes\\wave-up.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\shapes\\wave-up.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\shapes\\waves-gray.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\shapes\\waves-gray.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\shapes\\waves-white.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\shapes\\waves-white.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\small-logos\\icon-sun-cloud.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\small-logos\\icon-sun-cloud.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\small-logos\\logo-atlassian.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\small-logos\\logo-atlassian.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\small-logos\\logo-invision.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\small-logos\\logo-invision.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\small-logos\\logo-jira.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\small-logos\\logo-jira.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\small-logos\\logo-slack.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\small-logos\\logo-slack.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\small-logos\\logo-spotify.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\small-logos\\logo-spotify.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\small-logos\\logo-webdev.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\small-logos\\logo-webdev.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\small-logos\\logo-xd.svg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\small-logos\\logo-xd.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\team-1.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\team-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\team-2.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\team-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\team-3.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\team-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\team-4.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\team-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\angular.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\angular.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\bootstrap.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\bootstrap.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\dribbble.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\dribbble.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\dropbox.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\dropbox.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\mastercard.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\mastercard.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\paypal.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\paypal.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\react.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\react.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\sketch.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\sketch.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\slack.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\slack.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\spotify.jpeg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\spotify.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\tim.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\tim.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\unass.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\unass.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\visa.png",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\visa.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\theme\\vue.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\theme\\vue.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\img\\vr-bg.jpg",
+      "PackagePath": "staticwebassets\\admin_assets\\img\\vr-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\core\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\core\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\core\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\core\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\core\\popper.min.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\core\\popper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\plugins\\Chart.extension.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\plugins\\Chart.extension.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\plugins\\bootstrap-notify.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\plugins\\bootstrap-notify.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\plugins\\chartjs.min.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\plugins\\chartjs.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\plugins\\perfect-scrollbar.min.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\plugins\\perfect-scrollbar.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\plugins\\smooth-scrollbar.min.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\plugins\\smooth-scrollbar.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\soft-ui-dashboard.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\soft-ui-dashboard.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\soft-ui-dashboard.js.map",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\soft-ui-dashboard.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\js\\soft-ui-dashboard.min.js",
+      "PackagePath": "staticwebassets\\admin_assets\\js\\soft-ui-dashboard.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_alert.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_avatars.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_avatars.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_badge.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_badge.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_breadcrumbs.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_breadcrumbs.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_buttons.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_cards.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_cards.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_dark-version.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_dark-version.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_dropdown.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_dropup.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_dropup.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_fixed-plugin.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_fixed-plugin.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_footer.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_footer.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_forms.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_gradients.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_gradients.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_header.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_header.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_info-areas.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_info-areas.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_misc.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_misc.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_nav.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_nav.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_navbar-vertical.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_navbar-vertical.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_navbar.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_pagination.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_popovers.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_popovers.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_progress.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_progress.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_rtl.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_rtl.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_social-buttons.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_social-buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_tables.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_tables.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_tilt.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_tilt.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_timeline.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_timeline.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_tooltips.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_tooltips.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_typography.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_typography.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_utilities-extend.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_utilities-extend.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_utilities.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\_variables.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_accordion.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_accordion.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_alert.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_badge.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_badge.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_breadcrumb.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_breadcrumb.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_button-group.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_button-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_buttons.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_card.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_card.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_carousel.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_carousel.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_close.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_close.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_containers.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_containers.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_dropdown.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_forms.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_functions.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_functions.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_grid.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_helpers.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_helpers.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_images.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_images.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_list-group.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_list-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_maps.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_maps.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_mixins.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_mixins.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_modal.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_modal.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_nav.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_nav.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_navbar.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_offcanvas.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_offcanvas.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_pagination.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_placeholders.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_placeholders.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_popover.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_popover.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_progress.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_progress.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_reboot.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_reboot.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_root.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_root.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_spinners.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_spinners.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_tables.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_tables.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_toasts.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_toasts.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_tooltip.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_tooltip.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_transitions.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_transitions.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_type.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_type.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_utilities.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_variables-dark.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_variables-dark.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_variables.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\bootstrap-grid.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\bootstrap-grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\bootstrap-reboot.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\bootstrap-reboot.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\bootstrap-utilities.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\bootstrap-utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\bootstrap.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\bootstrap.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_floating-labels.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_floating-labels.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-check.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-check.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-control.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-control.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-range.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-range.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-select.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-select.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-text.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_form-text.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_input-group.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_input-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_labels.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_labels.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_validation.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\forms\\_validation.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_clearfix.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_clearfix.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_color-bg.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_color-bg.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_colored-links.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_colored-links.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_focus-ring.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_focus-ring.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_icon-link.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_icon-link.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_position.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_position.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_ratio.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_ratio.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_stacks.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_stacks.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_stretched-link.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_stretched-link.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_text-truncation.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_text-truncation.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_visually-hidden.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_visually-hidden.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_vr.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\helpers\\_vr.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_alert.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_alert.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_backdrop.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_backdrop.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_banner.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_banner.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_border-radius.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_border-radius.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_box-shadow.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_box-shadow.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_breakpoints.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_breakpoints.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_caret.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_caret.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_clearfix.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_clearfix.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_color-mode.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_color-mode.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_color-scheme.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_color-scheme.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_container.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_container.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_deprecate.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_deprecate.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_forms.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_gradients.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_gradients.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_grid.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_image.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_image.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_list-group.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_list-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_lists.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_lists.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_pagination.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_reset-text.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_reset-text.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_resize.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_resize.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_table-variants.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_table-variants.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_text-truncate.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_text-truncate.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_transition.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_transition.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_utilities.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_visually-hidden.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\mixins\\_visually-hidden.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\jasmine.js",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\jasmine.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\mixins\\_auto-import-of-variables-dark.test.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\mixins\\_auto-import-of-variables-dark.test.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\mixins\\_color-modes.test.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\mixins\\_color-modes.test.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\mixins\\_media-query-color-mode-full.test.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\mixins\\_media-query-color-mode-full.test.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\mixins\\_utilities.test.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\mixins\\_utilities.test.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\sass-true\\register.js",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\sass-true\\register.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\sass-true\\runner.js",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\sass-true\\runner.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\utilities\\_api.test.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\tests\\utilities\\_api.test.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\utilities\\_api.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\utilities\\_api.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\vendor\\_rfs.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\bootstrap\\vendor\\_rfs.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\cards\\card-background.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\cards\\card-background.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\custom\\_styles.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\custom\\_styles.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\custom\\_variables.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\custom\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_form-check.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_form-check.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_form-select.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_form-select.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_form-switch.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_form-switch.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_forms.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_input-group.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_input-group.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_inputs.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_inputs.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_labels.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\forms\\_labels.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_badge.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_badge.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_colored-shadows.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_colored-shadows.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_container.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_container.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_hover.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_hover.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_social-buttons.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\_social-buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\mixins.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\mixins\\mixins.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\_flatpickr.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\_flatpickr.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\_nouislider.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\_nouislider.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\_perfect-scrollbar.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\_perfect-scrollbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\_prism.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\_prism.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\plugins.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\plugins\\free\\plugins.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\theme.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\theme.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_animations.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_animations.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_avatars.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_avatars.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_badge.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_badge.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_breadcrumb.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_breadcrumb.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_cards-extend.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_cards-extend.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_cards.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_cards.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_choices.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_choices.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_dark-version.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_dark-version.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_dropdowns.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_dropdowns.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_fixed-plugin.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_fixed-plugin.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_form-switch.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_form-switch.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_full-calendar.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_full-calendar.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_header.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_header.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_info-areas.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_info-areas.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_misc-extend.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_misc-extend.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_misc.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_misc.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_navbar-vertical.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_navbar-vertical.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_navbar.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_pagination.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_rtl.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_rtl.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_social-buttons.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_social-buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_table.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_table.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_timeline.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_timeline.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_utilities-extend.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_utilities-extend.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_utilities.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_virtual-reality.scss",
+      "PackagePath": "staticwebassets\\admin_assets\\scss\\soft-ui-dashboard\\variables\\_virtual-reality.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\auth\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\fontawesome-all.min.css",
+      "PackagePath": "staticwebassets\\auth\\css\\fontawesome-all.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-style.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-style.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme1.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme1.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme10.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme10.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme11.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme11.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme12.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme12.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme13.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme13.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme14.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme14.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme15.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme15.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme16.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme16.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme17.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme17.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme18.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme18.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme19.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme19.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme2.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme2.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme20.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme20.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme21.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme21.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme22.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme22.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme23.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme23.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme24.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme24.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme25.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme25.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme26.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme26.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme27.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme27.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme28.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme28.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme29.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme29.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme3.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme3.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme30.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme30.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme31.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme31.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme32.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme32.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme33.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme33.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme34.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme34.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme35.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme35.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme36.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme36.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme37.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme37.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme38.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme38.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme39.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme39.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme4.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme4.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme40.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme40.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme41.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme41.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme42.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme42.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme43.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme43.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme5.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme5.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme6.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme6.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme7.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme7.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme8.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme8.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\css\\iofrm-theme9.css",
+      "PackagePath": "staticwebassets\\auth\\css\\iofrm-theme9.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic1.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic1.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic10.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic10.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic13-1.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic13-1.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic13-2.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic13-2.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic14.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic14.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic15.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic15.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic16.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic16.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic2.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic2.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic3.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic3.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic4.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic4.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic5.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic5.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic6.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic6.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic7.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic7.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic8.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic8.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\graphic9.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\graphic9.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\icon1.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\icon1.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\img1.jpg",
+      "PackagePath": "staticwebassets\\auth\\images\\img1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\img2.jpg",
+      "PackagePath": "staticwebassets\\auth\\images\\img2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\img3.png",
+      "PackagePath": "staticwebassets\\auth\\images\\img3.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\img4.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\img4.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\img5.png",
+      "PackagePath": "staticwebassets\\auth\\images\\img5.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-black.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-black.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-dark.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-dark.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-dark2.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-dark2.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-grey.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-grey.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-light.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-light.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-pink.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-pink.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-purple.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-purple.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-salpink.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-salpink.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\images\\logo-yellow.svg",
+      "PackagePath": "staticwebassets\\auth\\images\\logo-yellow.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form1.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form10.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form11.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form12.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form13.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form14.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form15-p.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form15-p.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form15.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form16.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form17.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form18.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form19.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form2.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form20.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form21.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form22.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form23.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form24.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form25.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form26.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form27.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form28.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form28.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form29.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form29.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form3.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form30.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form30.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form31.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form31.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form32.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form32.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form33.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form33.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form34.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form34.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form35.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form35.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form36.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form36.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form37.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form37.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form38.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form38.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form39.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form39.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form4.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form40.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form40.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form41.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form41.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form42.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form42.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form43.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form43.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form5.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form6.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form7.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form8.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\img\\form9.jpg",
+      "PackagePath": "staticwebassets\\auth\\img\\form9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\auth\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\js\\cleave.min.js",
+      "PackagePath": "staticwebassets\\auth\\js\\cleave.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\js\\jquery.min.js",
+      "PackagePath": "staticwebassets\\auth\\js\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\js\\main.js",
+      "PackagePath": "staticwebassets\\auth\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\js\\popper.min.js",
+      "PackagePath": "staticwebassets\\auth\\js\\popper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\20250704_155455_bcc68cc8-1384-4c5b-bd94-d53f07ba63a1.png",
+      "PackagePath": "staticwebassets\\auth\\uploads\\20250704_155455_bcc68cc8-1384-4c5b-bd94-d53f07ba63a1.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\20250829_135930_648d6ea4-a15b-4e7e-bbc0-0b89e8267841.jpg",
+      "PackagePath": "staticwebassets\\auth\\uploads\\20250829_135930_648d6ea4-a15b-4e7e-bbc0-0b89e8267841.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\20250829_140500_4932230c-b463-453f-9717-2dd14abf89cc.png",
+      "PackagePath": "staticwebassets\\auth\\uploads\\20250829_140500_4932230c-b463-453f-9717-2dd14abf89cc.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\4d033116-c87f-4a40-a675-319bafb74255.png",
+      "PackagePath": "staticwebassets\\auth\\uploads\\4d033116-c87f-4a40-a675-319bafb74255.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\d6369477-716b-4523-8eda-3e252caee8cc.png",
+      "PackagePath": "staticwebassets\\auth\\uploads\\d6369477-716b-4523-8eda-3e252caee8cc.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\f34f2afc-34e4-4ff1-8aad-855d04c0f990.png",
+      "PackagePath": "staticwebassets\\auth\\uploads\\f34f2afc-34e4-4ff1-8aad-855d04c0f990.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\main.css",
+      "PackagePath": "staticwebassets\\auth\\uploads\\main.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\03ceea3c-cd3c-4390-9f1e-b23d784b7a8c.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\03ceea3c-cd3c-4390-9f1e-b23d784b7a8c.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\13b8a9de-15e2-4b87-be2a-d8c3b8b2a18f.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\13b8a9de-15e2-4b87-be2a-d8c3b8b2a18f.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\33bff8da-3467-4895-be03-fa9beb7cd52d.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\33bff8da-3467-4895-be03-fa9beb7cd52d.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\351f1719-e0a0-4994-87a6-6eba12e1bd81.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\351f1719-e0a0-4994-87a6-6eba12e1bd81.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\3dc9b5c0-c39b-452c-acde-a02235bbeca8.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\3dc9b5c0-c39b-452c-acde-a02235bbeca8.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\4b9efe00-9fb6-4df5-8236-867cefe63504.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\4b9efe00-9fb6-4df5-8236-867cefe63504.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\4fd2d395-eb2b-442e-9d7d-9b1cccc588ce.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\4fd2d395-eb2b-442e-9d7d-9b1cccc588ce.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\6d5b20ed-d644-43a4-8cd6-a0a4a38d72c4.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\6d5b20ed-d644-43a4-8cd6-a0a4a38d72c4.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\7b759761-f1e9-4fe5-802d-21a6a4a23f50.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\7b759761-f1e9-4fe5-802d-21a6a4a23f50.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\82b92830-d9e6-4a80-988d-33866109b5b2.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\82b92830-d9e6-4a80-988d-33866109b5b2.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\92e74701-31db-43a0-b947-eda41cf8937f.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\92e74701-31db-43a0-b947-eda41cf8937f.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\df8b179a-d1cf-4f59-9bfb-1dd64e83321c.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\df8b179a-d1cf-4f59-9bfb-1dd64e83321c.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\resume\\e940cc3f-a17c-4844-8239-c19800f0a9d3.pdf",
+      "PackagePath": "staticwebassets\\auth\\uploads\\resume\\e940cc3f-a17c-4844-8239-c19800f0a9d3.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\uploads\\unknown.png",
+      "PackagePath": "staticwebassets\\auth\\uploads\\unknown.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-brands-400.eot",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-brands-400.eot"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-brands-400.svg",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-brands-400.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-brands-400.ttf",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-brands-400.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-brands-400.woff",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-brands-400.woff"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-brands-400.woff2",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-brands-400.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-brands-400d41d.eot",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-brands-400d41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-regular-400.eot",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-regular-400.eot"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-regular-400.svg",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-regular-400.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-regular-400.ttf",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-regular-400.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-regular-400.woff",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-regular-400.woff"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-regular-400.woff2",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-regular-400.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-regular-400d41d.eot",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-regular-400d41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-solid-900.eot",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-solid-900.eot"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-solid-900.svg",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-solid-900.svg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-solid-900.ttf",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-solid-900.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-solid-900.woff",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-solid-900.woff"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-solid-900.woff2",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-solid-900.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\auth\\webfonts\\fa-solid-900d41d.eot",
+      "PackagePath": "staticwebassets\\auth\\webfonts\\fa-solid-900d41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\about-2.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\about-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\about-5.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\about-5.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\apple-touch-icon.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\apple-touch-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\avatar-1.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\avatar-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\avatar-2.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\avatar-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\avatar-3.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\avatar-3.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\avatar-4.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\avatar-4.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\avatar-5.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\avatar-5.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\clients\\client-1.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\clients\\client-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\clients\\client-2.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\clients\\client-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\clients\\client-3.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\clients\\client-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\clients\\client-4.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\clients\\client-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\clients\\client-5.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\clients\\client-5.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\clients\\client-6.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\clients\\client-6.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\clients\\client-7.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\clients\\client-7.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\clients\\client-8.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\clients\\client-8.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\features-illustration-1.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\features-illustration-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\features-illustration-2.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\features-illustration-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\features-illustration-3.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\features-illustration-3.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\illustration-1.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\illustration-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\logo.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\phone-app-screen.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\phone-app-screen.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\services.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\services.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\testimonials\\testimonials-1.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\testimonials\\testimonials-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\testimonials\\testimonials-2.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\testimonials\\testimonials-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\testimonials\\testimonials-3.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\testimonials\\testimonials-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\img\\testimonials\\testimonials-4.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\img\\testimonials\\testimonials-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\css\\main.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\css\\main.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\about-2.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\about-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\about-5.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\about-5.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\apple-touch-icon.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\apple-touch-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\avatar-1.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\avatar-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\avatar-2.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\avatar-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\avatar-3.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\avatar-3.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\avatar-4.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\avatar-4.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\avatar-5.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\avatar-5.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\clients\\client-1.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\clients\\client-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\clients\\client-2.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\clients\\client-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\clients\\client-3.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\clients\\client-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\clients\\client-4.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\clients\\client-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\clients\\client-5.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\clients\\client-5.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\clients\\client-6.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\clients\\client-6.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\clients\\client-7.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\clients\\client-7.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\clients\\client-8.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\clients\\client-8.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\features-illustration-1.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\features-illustration-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\features-illustration-2.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\features-illustration-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\features-illustration-3.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\features-illustration-3.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\illustration-1.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\illustration-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\logo.png",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\phone-app-screen.webp",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\phone-app-screen.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\services.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\services.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\testimonials\\testimonials-1.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\testimonials\\testimonials-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\testimonials\\testimonials-2.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\testimonials\\testimonials-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\testimonials\\testimonials-3.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\testimonials\\testimonials-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\img\\testimonials\\testimonials-4.jpg",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\img\\testimonials\\testimonials-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\js\\main.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\scss\\Readme.txt",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\scss\\Readme.txt"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\aos\\aos.cjs.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\aos\\aos.cjs.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\aos\\aos.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\aos\\aos.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\aos\\aos.esm.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\aos\\aos.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\aos\\aos.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\aos\\aos.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\aos\\aos.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\aos\\aos.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.json",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.json"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.scss",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\glightbox\\css\\glightbox.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\glightbox\\css\\glightbox.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\glightbox\\css\\glightbox.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\glightbox\\css\\glightbox.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\glightbox\\js\\glightbox.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\glightbox\\js\\glightbox.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\glightbox\\js\\glightbox.min.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\glightbox\\js\\glightbox.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\php-email-form\\validate.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\php-email-form\\validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\purecounter\\purecounter_vanilla.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\purecounter\\purecounter_vanilla.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\purecounter\\purecounter_vanilla.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\purecounter\\purecounter_vanilla.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\swiper\\swiper-bundle.min.css",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\swiper\\swiper-bundle.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\swiper\\swiper-bundle.min.js",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\swiper\\swiper-bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\assets\\vendor\\swiper\\swiper-bundle.min.js.map",
+      "PackagePath": "staticwebassets\\client_assets\\assets\\vendor\\swiper\\swiper-bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\forms\\Readme.txt",
+      "PackagePath": "staticwebassets\\client_assets\\forms\\Readme.txt"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\client_assets\\forms\\contact.php",
+      "PackagePath": "staticwebassets\\client_assets\\forms\\contact.php"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\company_logos\\1ef46183-732f-4eff-8c29-e7617f922cc3.png",
+      "PackagePath": "staticwebassets\\company_logos\\1ef46183-732f-4eff-8c29-e7617f922cc3.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\company_logos\\6e8f0bd9-6d85-4254-90c0-1d1dc3f5a691.png",
+      "PackagePath": "staticwebassets\\company_logos\\6e8f0bd9-6d85-4254-90c0-1d1dc3f5a691.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\company_logos\\unknown.png",
+      "PackagePath": "staticwebassets\\company_logos\\unknown.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\data\\fields.json",
+      "PackagePath": "staticwebassets\\data\\fields.json"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\css\\main.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\css\\main.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\about-2.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\about-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\about-5.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\about-5.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\apple-touch-icon.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\apple-touch-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\avatar-1.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\avatar-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\avatar-2.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\avatar-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\avatar-3.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\avatar-3.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\avatar-4.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\avatar-4.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\avatar-5.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\avatar-5.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\clients\\client-1.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\clients\\client-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\clients\\client-2.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\clients\\client-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\clients\\client-3.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\clients\\client-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\clients\\client-4.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\clients\\client-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\clients\\client-5.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\clients\\client-5.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\clients\\client-6.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\clients\\client-6.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\clients\\client-7.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\clients\\client-7.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\clients\\client-8.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\clients\\client-8.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\features-illustration-1.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\features-illustration-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\features-illustration-2.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\features-illustration-2.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\features-illustration-3.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\features-illustration-3.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\illustration-1.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\illustration-1.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\logo.png",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\phone-app-screen.webp",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\phone-app-screen.webp"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\services.jpg",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\services.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\testimonials\\testimonials-1.jpg",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\testimonials\\testimonials-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\testimonials\\testimonials-2.jpg",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\testimonials\\testimonials-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\testimonials\\testimonials-3.jpg",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\testimonials\\testimonials-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\img\\testimonials\\testimonials-4.jpg",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\img\\testimonials\\testimonials-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\js\\main.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\scss\\Readme.txt",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\scss\\Readme.txt"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\aos\\aos.cjs.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\aos\\aos.cjs.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\aos\\aos.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\aos\\aos.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\aos\\aos.esm.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\aos\\aos.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\aos\\aos.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\aos\\aos.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\aos\\aos.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\aos\\aos.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.json",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.json"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.scss",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.scss"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\glightbox\\css\\glightbox.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\glightbox\\css\\glightbox.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\glightbox\\css\\glightbox.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\glightbox\\css\\glightbox.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\glightbox\\js\\glightbox.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\glightbox\\js\\glightbox.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\glightbox\\js\\glightbox.min.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\glightbox\\js\\glightbox.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\php-email-form\\validate.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\php-email-form\\validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\purecounter\\purecounter_vanilla.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\purecounter\\purecounter_vanilla.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\purecounter\\purecounter_vanilla.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\purecounter\\purecounter_vanilla.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\swiper\\swiper-bundle.min.css",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\swiper\\swiper-bundle.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\swiper\\swiper-bundle.min.js",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\swiper\\swiper-bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\assets\\vendor\\swiper\\swiper-bundle.min.js.map",
+      "PackagePath": "staticwebassets\\job_assets\\assets\\vendor\\swiper\\swiper-bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\forms\\Readme.txt",
+      "PackagePath": "staticwebassets\\job_assets\\forms\\Readme.txt"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\forms\\contact.php",
+      "PackagePath": "staticwebassets\\job_assets\\forms\\contact.php"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\job_assets\\job.js",
+      "PackagePath": "staticwebassets\\job_assets\\job.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\resume\\resume.css",
+      "PackagePath": "staticwebassets\\resume\\resume.css"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\0d06e94d-8294-4b3c-b969-bddae7202a01.png",
+      "PackagePath": "staticwebassets\\templates\\0d06e94d-8294-4b3c-b969-bddae7202a01.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\19cf22c3-5d71-4892-8234-eef790b3fc17.png",
+      "PackagePath": "staticwebassets\\templates\\19cf22c3-5d71-4892-8234-eef790b3fc17.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\1b62f7e0-52f2-42d7-b637-74f94331a172.PNG",
+      "PackagePath": "staticwebassets\\templates\\1b62f7e0-52f2-42d7-b637-74f94331a172.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\221366d0-b3a3-400d-8841-c5e32aafee9a.png",
+      "PackagePath": "staticwebassets\\templates\\221366d0-b3a3-400d-8841-c5e32aafee9a.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\331330b2-3e5e-4dab-be04-796014d1c651.PNG",
+      "PackagePath": "staticwebassets\\templates\\331330b2-3e5e-4dab-be04-796014d1c651.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\75677f14-f816-4e0e-a7ca-fa0bd3020fcc.PNG",
+      "PackagePath": "staticwebassets\\templates\\75677f14-f816-4e0e-a7ca-fa0bd3020fcc.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\82260d91-4b78-438a-953f-1b36017f602f.PNG",
+      "PackagePath": "staticwebassets\\templates\\82260d91-4b78-438a-953f-1b36017f602f.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\8c170d39-96b2-4f24-a83b-f2ff738b82cd.PNG",
+      "PackagePath": "staticwebassets\\templates\\8c170d39-96b2-4f24-a83b-f2ff738b82cd.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\9a1f5402-02f5-4ee9-a079-d28111ee1129.PNG",
+      "PackagePath": "staticwebassets\\templates\\9a1f5402-02f5-4ee9-a079-d28111ee1129.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\b8ffae73-76d6-4b31-a60c-a579d8d76159.PNG",
+      "PackagePath": "staticwebassets\\templates\\b8ffae73-76d6-4b31-a60c-a579d8d76159.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\c334b28d-dd11-4384-bf54-6c5fc073d979.PNG",
+      "PackagePath": "staticwebassets\\templates\\c334b28d-dd11-4384-bf54-6c5fc073d979.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\cfefb512-9d94-4526-a69c-c3e0ab41608c.PNG",
+      "PackagePath": "staticwebassets\\templates\\cfefb512-9d94-4526-a69c-c3e0ab41608c.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\templates\\dc68b289-1d3c-4b76-8eea-f81526971c6b.PNG",
+      "PackagePath": "staticwebassets\\templates\\dc68b289-1d3c-4b76-8eea-f81526971c6b.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\video\\Admin - TalentTrik - Google Chrome 2025-08-26 02-34-30.mp4",
+      "PackagePath": "staticwebassets\\video\\Admin - TalentTrik - Google Chrome 2025-08-26 02-34-30.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\video\\Talentrik - Client - Google Chrome 2025-08-26 20-52-29.mp4",
+      "PackagePath": "staticwebassets\\video\\Talentrik - Client - Google Chrome 2025-08-26 20-52-29.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\webImages\\icon1.png",
+      "PackagePath": "staticwebassets\\webImages\\icon1.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\webImages\\icon2.png",
+      "PackagePath": "staticwebassets\\webImages\\icon2.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\webImages\\icon3.png",
+      "PackagePath": "staticwebassets\\webImages\\icon3.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\webImages\\logo1.png",
+      "PackagePath": "staticwebassets\\webImages\\logo1.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\webImages\\logo2.png",
+      "PackagePath": "staticwebassets\\webImages\\logo2.png"
+    },
+    {
+      "Id": "C:\\Users\\Usman\\source\\repos\\Vision 2025 (GigHire)\\wwwroot\\webImages\\logo3.png",
+      "PackagePath": "staticwebassets\\webImages\\logo3.png"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.Vision 2025 (GigHire).Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.Vision 2025 (GigHire).props",
+      "PackagePath": "build\\Vision 2025 (GigHire).props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.Vision 2025 (GigHire).props",
+      "PackagePath": "buildMultiTargeting\\Vision 2025 (GigHire).props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.Vision 2025 (GigHire).props",
+      "PackagePath": "buildTransitive\\Vision 2025 (GigHire).props"
+    }
+  ],
+  "ElementsToRemove": []
+}

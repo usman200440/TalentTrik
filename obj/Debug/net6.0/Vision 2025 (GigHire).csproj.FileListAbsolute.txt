@@ -1,0 +1,177 @@
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\appsettings.json
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).staticwebassets.runtime.json
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).exe
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).deps.json
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).runtimeconfig.json
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).pdb
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Humanizer.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Drawing.Common.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Runtime.Caching.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Security.Permissions.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Windows.Extensions.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).csproj.AssemblyReference.cache
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).AssemblyInfoInputs.cache
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).AssemblyInfo.cs
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).csproj.CoreCompileInputs.cache
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).RazorAssemblyInfo.cache
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).RazorAssemblyInfo.cs
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets\msbuild.Vision 2025 (GigHire).Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets\msbuild.build.Vision 2025 (GigHire).props
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Vision 2025 (GigHire).props
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Vision 2025 (GigHire).props
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\scopedcss\bundle\Vision 2025 (GigHire).styles.css
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\scopedcss\projectbundle\Vision 2025 (GigHire).bundle.scp.css
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2.34691EB3.Up2Date
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\refint\Vision 2025 (GigHire).dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).pdb
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).genruntimeconfig.cache
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\obj\Debug\net6.0\ref\Vision 2025 (GigHire).dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\DocumentFormat.OpenXml.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.IO.Packaging.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.Core.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.Fonts.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.Tokenization.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.Tokens.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\appsettings.json
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).staticwebassets.runtime.json
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).exe
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).deps.json
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).runtimeconfig.json
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Vision 2025 (GigHire).pdb
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\DocumentFormat.OpenXml.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Humanizer.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Drawing.Common.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.IO.Packaging.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Runtime.Caching.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Security.Permissions.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Windows.Extensions.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.Core.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.Fonts.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.Tokenization.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\UglyToad.PdfPig.Tokens.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).csproj.AssemblyReference.cache
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).AssemblyInfoInputs.cache
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).AssemblyInfo.cs
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).csproj.CoreCompileInputs.cache
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).RazorAssemblyInfo.cache
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).RazorAssemblyInfo.cs
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets\msbuild.Vision 2025 (GigHire).Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets\msbuild.build.Vision 2025 (GigHire).props
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Vision 2025 (GigHire).props
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Vision 2025 (GigHire).props
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\scopedcss\bundle\Vision 2025 (GigHire).styles.css
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\scopedcss\projectbundle\Vision 2025 (GigHire).bundle.scp.css
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2.34691EB3.Up2Date
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\refint\Vision 2025 (GigHire).dll
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).pdb
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\Vision 2025 (GigHire).genruntimeconfig.cache
+C:\Users\Usman\Desktop\fist review meeting files\Vision 2025 (GigHire)\obj\Debug\net6.0\ref\Vision 2025 (GigHire).dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Api.CommonProtos.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Api.Gax.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Api.Gax.Grpc.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Apis.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Apis.Auth.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Apis.Core.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Cloud.Firestore.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Cloud.Firestore.V1.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Cloud.Location.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.LongRunning.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Google.Protobuf.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Grpc.Auth.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Grpc.Core.Api.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Grpc.Net.Client.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Grpc.Net.Common.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\NaCl.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\PusherServer.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.CodeDom.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Linq.Async.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\System.Management.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Management.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\Stripe.net.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Usman\source\repos\Vision 2025 (GigHire)\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
